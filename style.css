@@ -797,3 +797,54 @@ footer a:hover { color: #a8d8ee; border-bottom-color: #a8d8ee; }
   .hero .hero-meta  { animation-delay: .22s; }
   @keyframes rise { to { opacity: 1; transform: translateY(0); } }
 }
+/*New code*/
+
+/* HERO — REGISTRATION AND MAILING LIST */
+
+.hero-meta .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.hero-meta .hero-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 16px;
+  margin: 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid var(--accent);
+  border-radius: 2px;
+  transition: background 0.2s, color 0.2s;
+}
+
+/* Primary — filled cyan registration button */
+.hero-meta .hero-actions .hero-register {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.hero-meta .hero-actions .hero-register:hover {
+  background: #a8d8ee;
+  color: var(--bg);
+}
+
+/* Secondary — outlined mailing-list button */
+.hero-meta .hero-actions .free-badge {
+  background: transparent;
+  color: var(--accent);
+  margin: 0;
+}
+
+.hero-meta .hero-actions .free-badge:hover {
+  background: rgba(126, 196, 227, 0.08);
+  color: #a8d8ee;
+}
