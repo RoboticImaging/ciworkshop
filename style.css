@@ -848,3 +848,29 @@ footer a:hover { color: #a8d8ee; border-bottom-color: #a8d8ee; }
   background: rgba(126, 196, 227, 0.08);
   color: #a8d8ee;
 }
+
+
+
+
+/* Mobile — hero registration and mailing-list buttons */
+@media (max-width: 640px) {
+  .hero-meta .hero-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .hero-meta .hero-actions a {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    justify-content: center;
+    text-align: center;
+    white-space: normal;
+    padding: 13px 12px;
+    margin: 0;
+    line-height: 1.5;
+  }
+}
+
