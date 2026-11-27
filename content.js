@@ -94,10 +94,19 @@ const SITE = {
       { label: 'Format', value: 'Talks, posters, breakout-workshops, networking, and community council' },
       { label: 'Price', value: 'Free to attend' }
     ],
-    badge: {
+   badge: {
       label: 'Sign up for our mailing list',
       href: 'https://ciworkshop.eo.page/',
-    },
+   },
+   register: {
+      label: 'Register for Free',
+      href: 'https://luma.com/0j1j58am',
+   },
+    //badge: {
+    //  label: 'Sign up for our mailing list',
+    //  href: 'https://ciworkshop.eo.page/',
+    //},
+     
     // submit: { label: 'Submit a poster or workshop →', href: 'calls.html' },
   },  /* ─────────────────────────────────────────────────────────────
      SECTION 01 — NEWS
