@@ -801,7 +801,7 @@ footer a:hover { color: #a8d8ee; border-bottom-color: #a8d8ee; }
 
 /* HERO — REGISTRATION AND MAILING LIST */
 
-.hero-meta .hero-actions {
+/*.hero-meta .hero-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -824,10 +824,10 @@ footer a:hover { color: #a8d8ee; border-bottom-color: #a8d8ee; }
   border: 1px solid var(--accent);
   border-radius: 2px;
   transition: background 0.2s, color 0.2s;
-}
+}*/
 
 /* Primary — filled cyan registration button */
-.hero-meta .hero-actions .hero-register {
+/*.hero-meta .hero-actions .hero-register {
   background: var(--accent);
   color: var(--bg);
 }
@@ -835,10 +835,10 @@ footer a:hover { color: #a8d8ee; border-bottom-color: #a8d8ee; }
 .hero-meta .hero-actions .hero-register:hover {
   background: #a8d8ee;
   color: var(--bg);
-}
+}*/
 
 /* Secondary — outlined mailing-list button */
-.hero-meta .hero-actions .free-badge {
+/*.hero-meta .hero-actions .free-badge {
   background: transparent;
   color: var(--accent);
   margin: 0;
@@ -847,13 +847,13 @@ footer a:hover { color: #a8d8ee; border-bottom-color: #a8d8ee; }
 .hero-meta .hero-actions .free-badge:hover {
   background: rgba(126, 196, 227, 0.08);
   color: #a8d8ee;
-}
+}*/
 
 
 
 
 /* Mobile — hero registration and mailing-list buttons */
-@media (max-width: 640px) {
+/*@media (max-width: 640px) {
   .hero-meta .hero-actions {
     display: flex;
     flex-direction: column;
@@ -871,6 +871,78 @@ footer a:hover { color: #a8d8ee; border-bottom-color: #a8d8ee; }
     padding: 13px 12px;
     margin: 0;
     line-height: 1.5;
+  }
+}*/
+
+/* HERO — REGISTRATION AND MAILING LIST */
+
+/* Works on desktop, tablets and mobile */
+.hero-meta .hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  width: 100%;
+  margin-top: 22px;
+}
+
+.hero-meta .hero-actions a {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 2px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: normal;
+  transition: background 0.2s, color 0.2s;
+}
+
+/* Primary — prominent mailing-list subscription */
+.hero-meta .hero-actions .free-badge {
+  order: -1;
+  background: var(--accent);
+  color: var(--bg);
+  margin: 0;
+}
+
+.hero-meta .hero-actions .free-badge:hover {
+  background: #a8d8ee;
+  color: var(--bg);
+}
+
+/* Secondary — outlined registration button */
+.hero-meta .hero-actions .hero-register {
+  background: transparent;
+  color: var(--accent);
+}
+
+.hero-meta .hero-actions .hero-register:hover {
+  background: rgba(126, 196, 227, 0.08);
+  color: #a8d8ee;
+}
+
+/* Mobile adjustments */
+@media (max-width: 640px) {
+  .hero-meta .hero-actions {
+    gap: 10px;
+  }
+
+  .hero-meta .hero-actions a {
+    min-height: 48px;
+    padding: 14px 12px;
+    font-size: 11px;
+    letter-spacing: 0.04em;
   }
 }
 
