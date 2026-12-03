@@ -92,14 +92,14 @@ const SITE = {
       { label: 'Date', value: '15-16 February 2027' },
       { label: 'Where', value: 'Westmead Innovation Quarter, Sydney' },
       { label: 'Format', value: 'Talks, posters, breakout-workshops, networking, and community council' },
-      { label: 'Price', value: 'Free to attend' }
+      { label: 'Price', value: 'Free, but places are limited: please register only if you plan to attend' }
     ],
    badge: {
       label: 'Sign up for our mailing list',
       href: 'https://ciworkshop.eo.page/',
    },
    register: {
-      label: 'Register for Free',
+      label: 'Register',
       href: 'https://luma.com/0j1j58am',
    },
     //badge: {
