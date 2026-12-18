@@ -397,6 +397,70 @@ function renderHero(d) {
     section.appendChild(grid);
     return section;
   }
+     function renderSponsors(d) {
+    const section = el('section', null);
+    section.id = 'sponsors';
+    section.appendChild(sectionHead(d.num, d.label, d.title));
+
+    const intro = el('div', 'section-body');
+    intro.appendChild(el('div'));
+
+    const prose = el('div', 'prose');
+    prose.appendChild(el('p', null, d.text));
+    intro.appendChild(prose);
+    section.appendChild(intro);
+
+    const grid = el('div', 'sponsors-grid');
+
+    d.companies.forEach(s => {
+      const card = el('div', 'sponsor-card');
+
+      const logoLink = el('a', 'sponsor-logo');
+      logoLink.href = s.url;
+      logoLink.target = '_blank';
+      logoLink.rel = 'noopener noreferrer';
+
+      const img = el('img');
+      img.src = s.logo;
+      img.alt = s.name;
+      img.loading = 'lazy';
+
+      logoLink.appendChild(img);
+      card.appendChild(logoLink);
+
+      const body = el('div', 'sponsor-body');
+
+      body.appendChild(el('h3', 'sponsor-name', s.name));
+      body.appendChild(el('p', 'sponsor-tagline', s.tagline));
+
+      if (s.extra) {
+        body.appendChild(el('p', 'sponsor-extra', s.extra));
+      }
+
+      const links = el('div', 'sponsor-links');
+
+      const website = el('a', null, s.website + ' ↗');
+      website.href = s.url;
+      website.target = '_blank';
+      website.rel = 'noopener noreferrer';
+      links.appendChild(website);
+
+      if (s.linkedin) {
+        const linkedin = el('a', null, 'LinkedIn ↗');
+        linkedin.href = s.linkedin;
+        linkedin.target = '_blank';
+        linkedin.rel = 'noopener noreferrer';
+        links.appendChild(linkedin);
+      }
+
+      body.appendChild(links);
+      card.appendChild(body);
+      grid.appendChild(card);
+    });
+
+    section.appendChild(grid);
+    return section;
+  }
 
   function renderInvolved(d) {
     if (!d.enabled) return null;
@@ -464,6 +528,7 @@ function renderHero(d) {
     wrap.appendChild(renderProgramme(SITE.programme));
     wrap.appendChild(renderSpeakers(SITE.speakers));
     wrap.appendChild(renderCommittee(SITE.committee));
+    wrap.appendChild(renderSponsors(SITE.sponsors));
 
     const involved = renderInvolved(SITE.involved);
     if (involved) wrap.appendChild(involved);
