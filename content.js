@@ -66,6 +66,7 @@ const SITE = {
       { label: 'Programme', href: '#programme', enabled: true },
       { label: 'Topics', href: '#topics', enabled: true },
       { label: 'Committee', href: '#committee', enabled: true },
+      { label: 'Sponsors', href: '#sponsors', enabled: true },
       { label: 'Submit', href: 'calls.html', enabled: true },
       { label: 'Register', href: 'https://luma.com/0j1j58am', enabled: true },
       { label: 'Get involved', href: '#involved', enabled: false },
@@ -406,7 +407,44 @@ speakers: {
       },
     ],
   },
+  /* ─────────────────────────────────────────────────────────────
+     SECTION 08 — SPONSORS
+  ───────────────────────────────────────────────────────────── */
 
+  sponsors: {
+    num: '08',
+    label: 'Sponsors',
+    title: 'Our sponsors.',
+    text: 'We gratefully acknowledge the support of our workshop sponsors.',
+
+    companies: [
+      {
+        name: 'Zabidou',
+        logo: 'sponsors/ZabidouLogo.png',
+        tagline: 'Ultra-vision for Industrial Robotics. Zabidou delivers automated, real-time & in-line QA that is fully integrable, and at industrial scale.',
+        extra: 'We’re always on the hunt for great hires, so come and speak to our team or reach out!',
+        url: 'https://www.zabidou.com/',
+        website: 'zabidou.com',
+      },
+      {
+        name: 'Vexev',
+        logo: 'sponsors/VexevLight.png',
+        tagline: 'Vexev is on a mission to improve lives by developing the next generation of vascular imaging solutions.',
+        extra: null,
+        url: 'https://vexev.com/',
+        website: 'vexev.com',
+        linkedin: 'https://www.linkedin.com/company/vexevvascular',
+      },
+      {
+        name: 'Presien',
+        logo: 'sponsors/PresienLogo.svg',
+        tagline: 'Presien builds physical AI for intelligent vehicles, from egocentric activity recognition to whole-site awareness. Working on multimodal perception, VLMs or large-scale vision data? Come and talk to us.',
+        extra: null,
+        url: 'https://presien.com/',
+        website: 'presien.com',
+      },
+    ],
+  },
 
   /* ─────────────────────────────────────────────────────────────
      SECTION 07 — GET INVOLVED  (currently hidden)
