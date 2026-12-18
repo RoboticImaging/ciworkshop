@@ -428,7 +428,7 @@ speakers: {
       },
       {
         name: 'Vexev',
-        logo: 'sponsors/VexevLight.png',
+        logo: 'sponsors/VexevDark.png',
         tagline: 'Vexev is on a mission to improve lives by developing the next generation of vascular imaging solutions.',
         extra: null,
         url: 'https://vexev.com/',
